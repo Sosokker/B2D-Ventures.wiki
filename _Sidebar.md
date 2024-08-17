@@ -1,7 +1,7 @@
 # Project Management
 * [Vision Statement](https://github.com/Sosokker/B2D-Ventures/wiki/Vision-Statement)
 * [Development Plan](https://github.com/Sosokker/B2D-Ventures/wiki/Development-Plan)
-* [Product Development (Database/Design)][[productdevelopment](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development)]
+* [Product Development (Database/Design)](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development)
 
 # Contributing
 * [Contributor Guideline](https://github.com/Sosokker/B2D-Ventures/wiki/Contributor-Guideline)
