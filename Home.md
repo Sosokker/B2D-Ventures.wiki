@@ -8,4 +8,4 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
 ## Vision and Development Plan
 - [Development Plan](https://github.com/Sosokker/B2D-Ventures/wiki/Development-Plan)
 - [Vision Statement](https://github.com/Sosokker/B2D-Ventures/wiki/Vision-Statement)
-- [Product Development (Database and Event Design)](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development)
+- [Product Development (Database and Design)](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development)
