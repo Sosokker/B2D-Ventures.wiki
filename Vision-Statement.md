@@ -37,23 +37,25 @@ B2D Venture aims to provide a more tailored and seamless experience by combining
 
 # Main Features
 
-1. User Registration and Authentication:
-- Separate registration flows for businesses and investors.
-- Future-proof registration with optional verification for added security.
-2. Business Listings:
-- Detailed business pitches, continuous updates, and investment opportunities.
-- Tagging and categorization features for intuitive navigation.
-3. Investment Process:
-- Clear and transparent fee structure (3% service fee upon successful funding).
-- Simple and secure transaction handling.
-4. Search and Filter Options:
-- Advanced filters based on industry, location, and tags.
-- Direct search by business name for quick access.
-5. Dashboards:
-- Investor dashboard showcasing investment history and new opportunities.
-- Business dashboard tracking funding progress and investor interactions.
-6. Detailed Business Profiles:
-- Standardized profiles with support of images, videos, and other media.
-7. Communication Tools:
-- Automated email notifications for investment updates and confirmations.
-- Meeting arrangements for high-value investments directly through the platform.
+1. **User Registration and Authentication**:
+    - Separate registration flows for businesses and investors.
+    - Future-proof registration with optional verification for added security.
+2. **Business Listings**:
+    - Detailed business pitches, continuous updates, and investment opportunities.
+    - Tagging and categorization features for intuitive navigation.
+3. **Investment Process**:
+    - Clear and transparent fee structure (3% service fee upon successful funding).
+    - Simple and secure transaction handling.
+4. **Search and Filter Options**:
+    - Advanced filters based on industry, location, and tags.
+    - Direct search by business name for quick access.
+5. **Dashboards**:
+    - Investor dashboard showcasing investment history and new opportunities.
+    - Business dashboard tracking funding progress and investor interactions.
+6. **Detailed Business Profiles**:
+    - Standardized profiles with support of images, videos, and other media.
+7. **Communication Tools**:
+    - Automated email notifications for investment updates and confirmations.
+    - Meeting arrangements for high-value investments directly through the platform.
+8. **Payment Tools**:
+    - Personal Wallet for easy investment streamline.
