@@ -41,6 +41,7 @@ Anyway, you can submit a addition pull requests:
 4. Write clear and concise [commit messages](#commit-message-guidelines).
 5. Test your changes thoroughly.
 6. Submit a pull request to the `main` branch with a detailed description of your changes.
+7. Wait for verification
 
 **Note**: Ensure your branch is up to date with the latest `main` branch before submitting a pull request.
 
