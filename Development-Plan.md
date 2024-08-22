@@ -1,3 +1,24 @@
+## Team Process
+
+### Team Roles and Responsibilities
+
+Our core team consist of 3 peoples
+- [sosokker](https://github.com/Sosokker)
+- [GGWPX](https://github.com/GGWPXXXX)
+- [saintdenis01](https://github.com/saintdenis01)
+
+Separate into 3 roles
+1. Frontend Developer: Focuses on building and maintaining the user interface
+2. Backend Developer: Develops and maintains server-side logic, databases, and APIs
+3. Manager: Manages project planning and progress using GitHub Projects
+
+### Workflows
+1. Task Assignment and Planning: Creates and assigns tasks using GitHub Projects
+2. Development Process: Developers work on assigned tasks in separate branches following the branch naming convention: `feature/branch-name`.
+3. Pull Request Workflow: Once a task is complete, the developer creates a pull request (PR) to merge their branch into the `main` branch.
+4. Testing and Deployment
+
+
 ## Technologies Stack
 
 <table>
