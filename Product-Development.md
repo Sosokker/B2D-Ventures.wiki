@@ -2,7 +2,7 @@
 ### First Draft
 **Usecase Diagram**
 
-<img alt="b2dusedcase" src="https://github.com/user-attachments/assets/34918a6f-18d2-43b5-91a3-a516a6774185" width="900">
+<img alt="b2dusedcase" src="https://github.com/user-attachments/assets/68f713e9-e3b1-4651-bdc9-604ad9381786" width="900">
 
 **Sitemap**
 
