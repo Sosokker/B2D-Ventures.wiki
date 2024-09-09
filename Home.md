@@ -9,3 +9,4 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
 - [Development Plan](https://github.com/Sosokker/B2D-Ventures/wiki/Development-Plan)
 - [Vision Statement](https://github.com/Sosokker/B2D-Ventures/wiki/Vision-Statement)
 - [Product Development (Database and Design)](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development)
+- [Use Cases and Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram)
