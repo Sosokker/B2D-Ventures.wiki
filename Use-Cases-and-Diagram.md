@@ -106,7 +106,7 @@
 
 
 
-## Fully Dressed Use Cases: B2D Ventures
+## Fully Dressed Use Cases
 
 ### Investors Use Case
 
