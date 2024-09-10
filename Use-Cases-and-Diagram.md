@@ -9,50 +9,101 @@
 <img alt="b2dusedcase" src="https://github.com/user-attachments/assets/68f713e9-e3b1-4651-bdc9-604ad9381786" width="600">
 
 ---
-## Brief Use Cases
+## Casual Use Cases
 
 ### Investor Use Cases
 
-- **Account Management**
-  - **Log in and Register**: Investor can create an account and access the system.
+#### Log in and Register
+| Step | Description |
+|------|-------------|
+| 1    | Investor navigates to the registration page. |
+| 2    | Investor fills out the required registration information. |
+| 3    | Investor submits the form. |
+| 4    | The platform creates an account for the investor and confirms registration. |
+| 5    | Investor logs into their newly created account. |
 
-- **Project and Business Interaction**
-  - **Follow Businesses**: Investor can subscribe to updates from specific businesses.
-  - **View Business Projects**: Investor can see details of projects posted by businesses.
-  - **Search for Projects or Businesses**: Investor can find specific projects or businesses.
-  - **Invest in Business**: Investor can fund a business project.
-  - **View Portfolio**: Investor can see an overview of their investments.
-  - **View Brief Financial Detail**: Investor can see summarized financial information.
+![Log in and Register Flowchart](path_to_flowchart_image)
 
-- **Communication and Support**
-  - **Contact Support**: Investor can reach out for assistance.
-  - **Setup Meeting with Business**: Investor can arrange meetings with business owners.
-  - **Specify Free Time for Meeting**: Investor can indicate availability for meetings.
+---
 
-- **Notifications and Updates**
-  - **Get Notified When Something is Updated**: Investor receives alerts on business changes.
-  - **Get Investment Info in Email**: Investor receives investment details via email.
+#### Follow Businesses
+| Step | Description |
+|------|-------------|
+| 1    | Investor browses the available businesses on the platform. |
+| 2    | Investor selects a business they are interested in. |
+| 3    | Investor clicks the "Follow" button to subscribe to updates from the business. |
+| 4    | The platform sends updates to the investor when there are new changes. |
 
-- **Search and Filtering**
-  - **Filter the Businesses and Projects**: Investor can refine search results.
+![Follow Businesses Flowchart](path_to_flowchart_image)
+
+---
+
+#### View Businesses
+| Step | Description |
+|------|-------------|
+| 1    | Investor navigates to the "Businesses" section. |
+| 2    | The platform displays a list of active projects posted by businesses. |
+| 3    | Investor selects a business to view more detailed information. |
+| 4    | The platform displays the project details including goals, funding, and key metrics. |
+
+![View Business Projects Flowchart](path_to_flowchart_image)
+
+---
+
+#### Invest in Business
+| Step | Description |
+|------|-------------|
+| 1    | Investor views a business project they are interested in funding. |
+| 2    | Investor clicks the "Invest" button. |
+| 3    | The platform shows the investment options and terms. |
+| 4    | Investor completes the investment process. |
+| 5    | The platform confirms the investment and updates the portfolio. |
+
+![Invest in Business Flowchart](path_to_flowchart_image)
+
+---
 
 ### Business Use Cases
 
-- **Project Management**
-  - **Submit Project to Site**: Business can post new project opportunities.
-  - **Upload Project Info**: Business can provide details about their project.
-  - **Track Funding**: Business can monitor investment progress.
+#### Submit Project to Site
+| Step | Description |
+|------|-------------|
+| 1    | Business logs into the platform. |
+| 2    | Business navigates to the "Submit Project" section. |
+| 3    | Business fills out project details, including title, description, and funding goals. |
+| 4    | The platform reviews and verifies the project submission. |
+| 5    | The project is posted live on the platform for investors to view. |
 
-- **Confidential Information Management**
-  - **Prepare Dataroom**: Business can set up secure document sharing.
-  - **Give Access to Specific User**: Business can control who views their confidential data.
+![Submit Project Flowchart](path_to_flowchart_image)
+
+---
 
 ### Admin Use Cases
 
-- **Project Verification**
-  - **Verify the Project**: Admin can review and approve submitted projects.
+#### Arrange Meeting Between Business and Investor
+| Step | Description |
+|------|-------------|
+| 1    | Admin receives a request from an investor to set up a meeting with a business. |
+| 2    | Admin verifies the investor’s request and checks the business’s availability. |
+| 3    | Admin coordinates with both parties to finalize a meeting time. |
+| 4    | Admin schedules the meeting on the platform and sends invitations to both the investor and the business. |
+| 5    | The platform sends reminders to both the investor and the business ahead of the meeting. |
 
-## Casual Use Cases
+![Arrange Meeting Flowchart](path_to_flowchart_image)
+
+---
+
+#### Verify the Project
+| Step | Description |
+|------|-------------|
+| 1    | Admin receives a notification of a newly submitted project. |
+| 2    | Admin reviews the project details, checking for accuracy and compliance. |
+| 3    | Admin either approves the project or requests changes. |
+| 4    | If approved, the project goes live on the platform. |
+
+![Verify the Project Flowchart](path_to_flowchart_image)
+
+
 
 
 ## Fully Dressed Use Cases
