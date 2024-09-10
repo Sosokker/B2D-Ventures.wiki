@@ -106,4 +106,104 @@
 
 
 
-## Fully Dressed Use Cases
+## Fully Dressed Use Cases: B2D Ventures
+
+### Investors Use Case
+
+####  Registration and Authentication
+
+| Aspect             | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| **Use Case Name**   | User Registration and Authentication                                                            |
+| **Primary Actor**   | Investor/Startup/Platform Administrator                                                         |
+| **Stakeholders**    | Legal Team, Platform Administrator                                                              |
+| **Precondition**    | The user must not have an account on the platform or must be logged out.                        |
+| **Main Success Scenario** | 1. The user navigates to the registration page. <br> 2. The user fills out the registration form with valid information. <br> 3. The user agrees to the platform's terms and conditions. <br> 4. The user submits the form. <br> 5. The system verifies the details and creates an account for the user. <br> 6. The system sends a confirmation email to the user. <br> 7. The user confirms the email, completing the registration. |
+| **Alternative Flows** | 1. Invalid form submission due to missing or incorrect data. <br> 2. The user does not confirm the email, leading to account inactivity. |
+| **Postcondition**   | The user is registered and authenticated on the platform.                                       |
+| **Flow Diagram**    | ![Flow diagram placeholder](#)                                                                  |
+
+#### Startup Deal Browsing and Filtering
+
+| Aspect             | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| **Use Case Name**   | Startup Deal Browsing and Filtering                                                             |
+| **Primary Actor**   | Investor                                                                                        |
+| **Stakeholders**    | Startups, Platform Administrator                                                                |
+| **Precondition**    | Investor must be logged in to the platform.                                                     |
+| **Main Success Scenario** | 1. Investor navigates to the deal browsing page. <br> 2. Investor selects filters such as industry, stage of investment, or location. <br> 3. The system returns a list of startups that meet the investor's criteria. <br> 4. The investor clicks on a startup profile to view more details. |
+| **Alternative Flows** | 1. No results meet the filter criteria, and the system displays a message. <br> 2. Investor clears filters to reset results. |
+| **Postcondition**   | The investor has a filtered list of startups and can view detailed profiles.                    |
+| **Flow Diagram**    | ![Flow diagram placeholder](#)                                                                  |
+
+#### Access Private Data Rooms
+
+| Aspect             | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| **Use Case Name**   | Access Private Data Rooms                                                                       |
+| **Primary Actor**   | Investor                                                                                        |
+| **Stakeholders**    | Startups, Legal Team, Platform Administrator                                                    |
+| **Precondition**    | Investor must have permission to access a specific startup's private data room.                 |
+| **Main Success Scenario** | 1. Investor clicks on a startup’s private data room link. <br> 2. The system checks the investor's permissions. <br> 3. If permitted, the system grants access to view confidential documents. <br> 4. Investor reviews the materials available in the data room. |
+| **Alternative Flows** | 1. Investor is not granted access and sees an error message. <br> 2. Investor contacts startup for access permissions. |
+| **Postcondition**   | The investor has accessed and reviewed confidential documents.                                  |
+| **Flow Diagram**    | ![Flow diagram placeholder](#)                                                                  |
+
+#### Investment Processing
+
+| Aspect             | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| **Use Case Name**   | Investment Processing                                                                           |
+| **Primary Actor**   | Investor                                                                                        |
+| **Stakeholders**    | Startups, Legal Team, Platform Administrator                                                    |
+| **Precondition**    | Investor must have completed due diligence and decided to invest in a startup.                  |
+| **Main Success Scenario** | 1. Investor clicks on the "Invest" button on a startup profile. <br> 2. The system presents a summary of the investment. <br> 3. Investor confirms the investment amount. <br> 4. The system processes the transaction and records the investment. <br> 5. Investor receives confirmation of the investment. |
+| **Alternative Flows** | 1. Insufficient funds prevent the transaction. <br> 2. Transaction fails due to legal or regulatory issues. |
+| **Postcondition**   | The investment is successfully processed and recorded.                                          |
+| **Flow Diagram**    | ![Flow diagram placeholder](#)                                                                  |
+
+### Admin Use Case
+#### Approve Changes 
+
+| Aspect             | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| **Use Case Name**   | Approve Changes                                                                                 |
+| **Primary Actor**   | Platform Administrator                                                                          |
+| **Stakeholders**    | Startups, Investors, Legal Team                                                                 |
+| **Precondition**    | Change requests are pending in the system (e.g., startup profiles, legal documents).            |
+| **Main Success Scenario** | 1. The administrator logs into the dashboard. <br> 2. The system shows a list of pending change requests. <br> 3. The administrator reviews each request. <br> 4. The administrator approves or denies each request. <br> 5. Approved changes are reflected on the platform. |
+| **Alternative Flows** | 1. The administrator rejects a change, and the system notifies the relevant party. |
+| **Postcondition**   | Changes are approved and reflected on the platform.                                             |
+| **Flow Diagram**    | ![Flow diagram placeholder](#)                                                                  |
+
+#### Meeting Scheduler
+
+| Aspect             | Description                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------------------|
+| **Use Case Name**   | Meeting Scheduler                                                                               |
+| **Primary Actor**   | Investor/Startup                                                                                |
+| **Stakeholders**    | Platform Administrator                                                                          |
+| **Precondition**    | Both the investor and startup must be logged in and interested in scheduling a meeting.         |
+| **Main Success Scenario** | 1. Investor or startup navigates to the meeting scheduler. <br> 2. They select a date and time from available options. <br> 3. The system sends a request to the other party. <br> 4. The other party confirms or reschedules the meeting. <br> 5. The system logs the meeting and notifies both parties. |
+| **Alternative Flows** | 1. The other party declines the meeting request. |
+| **Postcondition**   | A meeting is scheduled between the investor and the startup.                                    |
+| **Flow Diagram**    | ![Flow diagram placeholder](#)                                                                  |
+
+
+### Business Use Case
+#### Submit Project to Site
+
+| Aspect              | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Use Case Name**    | Submit Project to Site                                                                          |
+| **Primary Actor**    | Business (Startup)                                                                              |
+| **Stakeholders**     | Investors, Platform Administrator, Legal Team                                                   |
+| **Precondition**     | Business must have an account and be logged in.                                                 |
+| **Postcondition**    | The project is successfully submitted, verified, and posted on the platform for investors to view. |
+| **Main Success Scenario** | 1. The business logs into the platform. <br> 2. The business navigates to the "Submit Project" section. <br> 3. The business fills out all required project details, including title, description, funding goals, and supporting documents. <br> 4. The business submits the project for review. <br> 5. The platform reviews the project submission, ensuring compliance with platform guidelines and legal requirements. <br> 6. The platform notifies the business of the successful verification. <br> 7. The project is posted live on the platform for investors to view and interact with. |
+| **Alternative Flows** | 1. The business submits incomplete or incorrect details, and the platform prompts for corrections. <br> 2. The project fails the review process due to regulatory or platform guideline violations. The business is notified and given a chance to resubmit. ||
+| **Flow Diagram**     | ![Submit Project Flowchart](path_to_flowchart_image)                                            |
+
+### Notes
+- The project verification process can take up to 3-5 business days, depending on the complexity and regulatory requirements.
+
