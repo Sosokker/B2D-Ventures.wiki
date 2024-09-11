@@ -6,12 +6,13 @@
 
 #### Sitemap
 
-<img alt="b2dsitemap" src="https://github.com/user-attachments/assets/7d5432c7-0d2c-4a62-90c3-f35f88c8a4e1" width="900">
+<img alt="b2dsitemap" src="https://github.com/user-attachments/assets/0d9eed65-c7ca-45fb-ba3c-7820ce07741f" width="900">
 
 #### Conceptual Diagram
 
-<img alt="b2dConceptualV1" src="https://github.com/user-attachments/assets/4bcfbfa3-6a8b-4308-b03a-fa8390e88f95" width="900">
+<img alt="b2dConceptualV1" src="https://github.com/user-attachments/assets/f26c7a77-fbf2-48f9-93a5-7ea5d3695a5a" width="900">
 
 #### ER Diagram
 
-<img alt="b2dERV1" src="https://github.com/user-attachments/assets/a0a34394-c95d-41cc-8ebb-b3bace569a4a" width="900">
+<img alt="b2dERV1" src="https://github.com/user-attachments/assets/25476e84-6659-40d4-ab7a-37ed346e6c40" width="900">
+
