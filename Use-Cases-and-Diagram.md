@@ -9,6 +9,30 @@
 <img alt="b2dusedcase" src="https://github.com/user-attachments/assets/68f713e9-e3b1-4651-bdc9-604ad9381786" width="600">
 
 ---
+## Brief Use Cases
+
+
+    **Log in and Register**: Investor can create an account and access the system.
+    **Follow businesses**: Investor can subscribe to updates from specific businesses.
+    **View Business Projects**: Investor can see details of projects posted by businesses.
+    **Search up projects or businesses**: Investor can find specific projects or businesses.
+    **Access Dataroom**: Investor can view confidential business documents.
+    **Contact Support**: Investor can reach out for assistance.
+    **View portfolio**: Investor can see an overview of their investments.
+    **Get notify when something is updated**:Investor receives alerts on business changes.
+    **Invest in business**: Investor can fund a business project.
+    **Get investment info in email**: Investor receives investment details via email.
+    **View Brief Financial Detail**: Investor can see summarized financial information.
+    **Setup meeting with business**: Investor can arrange meetings with business owners.
+    **Filter the businesses and projects**: Investor can refine search results.
+    **Specify free time for meeting**: Investor can indicate availability for meetings.
+    **Submit project to site**: Business can post new project opportunities.
+    **Verify the project**: Admin can review and approve submitted projects.
+    **Upload project info**: Business can provide details about their project.
+    **Track funding**: Business can monitor investment progress.
+    **Prepare Dataroom**: Business can set up secure document sharing.
+    **Give access to specific user**: Business can control who views their confidential data.
+
 ## Casual Use Cases
 
 ### Investor Use Cases
@@ -203,7 +227,4 @@
 | **Main Success Scenario** | 1. The business logs into the platform. <br> 2. The business navigates to the "Submit Project" section. <br> 3. The business fills out all required project details, including title, description, funding goals, and supporting documents. <br> 4. The business submits the project for review. <br> 5. The platform reviews the project submission, ensuring compliance with platform guidelines and legal requirements. <br> 6. The platform notifies the business of the successful verification. <br> 7. The project is posted live on the platform for investors to view and interact with. |
 | **Alternative Flows** | 1. The business submits incomplete or incorrect details, and the platform prompts for corrections. <br> 2. The project fails the review process due to regulatory or platform guideline violations. The business is notified and given a chance to resubmit. ||
 | **Flow Diagram**     | ![Submit Project Flowchart](path_to_flowchart_image)                                            |
-
-### Notes
-- The project verification process can take up to 3-5 business days, depending on the complexity and regulatory requirements.
 
