@@ -17,3 +17,4 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
     * [Brief Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#brief-use-cases)
     * [Casual Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#casual-use-cases)
     * [Fully Dressed Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#fully-dressed-use-cases)
+* [Retrospective](https://github.com/Sosokker/B2D-Ventures/wiki/Retrospective)
