@@ -37,83 +37,128 @@
 
 ### Investor Use Cases
 
-#### Log in and Register
-| Step | Description |
-|------|-------------|
+| Step | Main Scenario Description |
+|------|---------------------------|
 | 1    | Investor navigates to the registration page. |
 | 2    | Investor fills out the required registration information. |
 | 3    | Investor submits the form. |
 | 4    | The platform creates an account for the investor and confirms registration. |
 | 5    | Investor logs into their newly created account. |
 
+| Step  | Alternative Scenario Description |
+|-------|----------------------------------|
+| 3a    | Investor submits the form but encounters an error due to missing or incorrect information. |
+| 3b    | The platform displays an error message indicating the specific fields that need correction. |
+| 3c    | Investor corrects the information and resubmits the form. |
+| 4a    | If the email is already registered, the platform prompts the investor to log in or reset their password. |
+
+
 ---
 
 #### Follow Businesses
-| Step | Description |
-|------|-------------|
+| Step | Main Scenario Description |
+|------|---------------------------|
 | 1    | Investor browses the available businesses on the platform. |
 | 2    | Investor selects a business they are interested in. |
 | 3    | Investor clicks the "Follow" button to subscribe to updates from the business. |
 | 4    | The platform sends updates to the investor when there are new changes. |
 
+| Step  | Alternative Scenario Description |
+|-------|----------------------------------|
+| 3a    | Investor clicks the "Follow" button but encounters a network error. |
+| 3b    | The platform displays a message indicating the error and suggests retrying. |
+| 3c    | Investor retries and successfully follows the business. |
+
 ---
 
 #### View Businesses
-| Step | Description |
-|------|-------------|
+| Step | Main Scenario Description |
+|------|---------------------------|
 | 1    | Investor navigates to the "Businesses" section. |
 | 2    | The platform displays a list of active projects posted by businesses. |
 | 3    | Investor selects a business to view more detailed information. |
 | 4    | The platform displays the project details including goals, funding, and key metrics. |
 
+| Step  | Alternative Scenario Description |
+|-------|----------------------------------|
+| 2a    | The platform is temporarily unable to load the list of businesses due to server issues. |
+| 2b    | The platform displays a message indicating the issue and suggests trying again later. |
+| 3a    | Investor uses search filters to find specific types of businesses or projects. |
+
 ---
 
 #### Invest in Business
-| Step | Description |
-|------|-------------|
+| Step | Main Scenario Description |
+|------|---------------------------|
 | 1    | Investor views a business project they are interested in funding. |
 | 2    | Investor clicks the "Invest" button. |
 | 3    | The platform shows the investment options and terms. |
 | 4    | Investor completes the investment process. |
 | 5    | The platform confirms the investment and updates the portfolio. |
 
-![Invest in Business Flowchart](path_to_flowchart_image)
+| Step  | Alternative Scenario Description |
+|-------|----------------------------------|
+| 2a    | Investor clicks the "Invest" button but decides to review the terms later. |
+| 3a    | Investor saves the project to a "Favorites" list for future consideration. |
+| 4a    | Investor encounters an issue with payment processing and contacts support for assistance. |
+
 
 ---
 
 ### Business Use Cases
 
 #### Submit Project to Site
-| Step | Description |
-|------|-------------|
+| Step | Main Scenario Description |
+|------|---------------------------|
 | 1    | Business logs into the platform. |
 | 2    | Business navigates to the "Submit Project" section. |
 | 3    | Business fills out project details, including title, description, and funding goals. |
 | 4    | The platform reviews and verifies the project submission. |
 | 5    | The project is posted live on the platform for investors to view. |
 
+| Step  | Alternative Scenario Description |
+|-------|----------------------------------|
+| 3a    | Business submits incomplete project details. |
+| 4a    | The platform requests additional information or corrections before proceeding with the review. |
+| 4b    | Business updates the project details and resubmits for review. |
+
+
 ---
 
 ### Admin Use Cases
 
 #### Arrange Meeting Between Business and Investor
-| Step | Description |
-|------|-------------|
+| Step | Main Scenario Description |
+|------|---------------------------|
 | 1    | Admin receives a request from an investor to set up a meeting with a business. |
 | 2    | Admin verifies the investor’s request and checks the business’s availability. |
 | 3    | Admin coordinates with both parties to finalize a meeting time. |
 | 4    | Admin schedules the meeting on the platform and sends invitations to both the investor and the business. |
 | 5    | The platform sends reminders to both the investor and the business ahead of the meeting. |
 
+| Step  | Alternative Scenario Description |
+|-------|----------------------------------|
+| 2a    | Admin finds that the business is unavailable at the requested time. |
+| 3a    | Admin proposes alternative meeting times to the investor. |
+| 4a    | Investor and business agree on a new time, and the admin schedules the meeting. |
+
+
 ---
 
 #### Verify the Project
-| Step | Description |
-|------|-------------|
+| Step | Main Scenario Description |
+|------|---------------------------|
 | 1    | Admin receives a notification of a newly submitted project. |
 | 2    | Admin reviews the project details, checking for accuracy and compliance. |
 | 3    | Admin either approves the project or requests changes. |
 | 4    | If approved, the project goes live on the platform. |
+
+| Step  | Alternative Scenario Description |
+|-------|----------------------------------|
+| 2a    | Admin finds discrepancies or missing information in the project details. |
+| 3a    | Admin requests additional information or corrections from the business. |
+| 3b    | Business provides the necessary updates, and the admin re-evaluates the project. |
+| 3c    | If the project is not approved, the admin provides feedback and suggestions for resubmission. |
 
 
 ## Fully Dressed Use Cases
