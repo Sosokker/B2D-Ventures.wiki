@@ -2,10 +2,11 @@
 
 ### Team Roles and Responsibilities
 
-Our core team consist of 3 peoples
+Our core team consist of 4 peoples
 - [sosokker](https://github.com/Sosokker)
 - [GGWPX](https://github.com/GGWPXXXX)
-- [saintdenis01](https://github.com/saintdenis01)
+- [CondricNay](https://github.com/CondricNay)
+- [Nantawat6510545543](https://github.com/Nantawat6510545543)
 
 Separate into 3 roles
 1. Frontend Developer: Focuses on building and maintaining the user interface
