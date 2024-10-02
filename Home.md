@@ -6,6 +6,8 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
 
 
 ## Vision and Development Plan
+* [Project proposal](https://docs.google.com/document/d/1Eq4Pk0W7zJXRBw4bVAbbqvjSVTj67E4-zUuBfWSXT7Q/edit#heading=h.umrvu22j5ris)
+
 * [Development Plan](https://github.com/Sosokker/B2D-Ventures/wiki/Development-Plan)
 
 * [Vision Statement](https://github.com/Sosokker/B2D-Ventures/wiki/Vision-Statement)
