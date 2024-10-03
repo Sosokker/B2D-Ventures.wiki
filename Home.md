@@ -31,3 +31,5 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
     * [Fully Dressed Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#fully-dressed-use-cases)
 
 * [Retrospective](https://github.com/Sosokker/B2D-Ventures/wiki/Retrospective)
+
+* [UAT Doc](https://docs.google.com/document/d/1iZ0PNvSJi8_6T2wQ8FS_Gy4x4iu91H0PxbfgWGaLaZ0/edit?usp=sharing)
