@@ -12,6 +12,8 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
 
 * [Vision Statement](https://github.com/Sosokker/B2D-Ventures/wiki/Vision-Statement)
 
+* [User Story Map](https://docs.google.com/spreadsheets/d/1Rl-W_A65sd-HSXg74AdkVCS_oKaHNeYqxKp-pnacAKs/edit?gid=1767904539#gid=1767904539)
+
 * [Product Development (Database/Design)](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development)
 
     * [Usecase Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#usecase-diagram)
