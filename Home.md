@@ -34,6 +34,6 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
 
 * [Retrospective](https://github.com/Sosokker/B2D-Ventures/wiki/Retrospective)
 
-* [Sequence Diagram]
+* [[Sequence Diagram]]
 
 * [UAT Doc](https://docs.google.com/document/d/1iZ0PNvSJi8_6T2wQ8FS_Gy4x4iu91H0PxbfgWGaLaZ0/edit?usp=sharing)
