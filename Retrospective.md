@@ -1,30 +1,77 @@
-# Retrospective Meeting
+# Meeting Summary
 
-## Meeting Summary
+## Iteration 1 (29/08/2024)  
+**Attendees**: Sirin, Pattadon, Denise  
+**Meeting Type**: Retrospective  
 
-### First meet
+### What went well?
+- No technical difficulties encountered.
+- Strong teamwork and consistent communication.
 
-| **Date**       | 29/08/2024         |
-|----------------|------------------------|
-| **Attendees**  | Sirin, Pattadon, Denise     |
+### What went wrong?
+- **Time Management**: Task clarity and better teamwork needed.
 
-| **From**    | **To**     | **Positive Aspects**       | **Areas for Improvement**            |
-|-------------|------------|----------------------------|--------------------------------------|
-| **Denise**  | **Sirin**  | Doing great                | Clearer tasks, work as a team more   |
-|             | **Pattadon**| Doing great                | Clearer tasks, work as a team more   |
-| **Pattadon**| **Sirin**  | Knows technical stuff       | No suggestion                       |
-|             | **Denise**  | No suggestion              | No suggestion                       |
-| **Sirin**   | **Denise**  | No suggestion              | No suggestion                       |
-|             | **Pattadon**| Finishes tasks on time      | No suggestion                       |
+### Areas for improvement:
+- **Pair Programming**: Define tasks more clearly and collaborate more effectively as a team.
 
-### Second meet
+---
 
-| **Date**       | 11/09/2024         |
-|----------------|------------------------|
-| **Attendees**  | Sirin, Pattadon |
+## Iteration 2 (11/09/2024)  
+**Attendees**: Sirin, Pattadon  
+**Meeting Type**: Retrospective  
 
-| **From**    | **To**     | **Positive Aspects**       | **Areas for Improvement**            |
-|-------------|------------|----------------------------|--------------------------------------|
-| **Pattadon**| **Sirin**  | Knows technical stuff       | Communicate to each other more + Try to notify member if we change any tech in stack|
-| **Sirin**   | **Pattadon**  | Finish task in time| Communicate to each other more|
+### What went well?
+- Strong technical knowledge.
+- Tasks completed on time.
 
+### What went wrong?
+- **No Notable Errors**: Very few obstacles encountered in this iteration.
+
+### Areas for improvement:
+- Notify team members when making changes to the tech stack.
+- Increase communication among team members.
+
+---
+
+## Iteration 3 (27/09/2024)  
+**Attendees**: Sirin, Pattadon, Nantawat, Naytitorn  
+**Meeting Type**: General Meeting (Team Integration)  
+
+### Main Topic:
+- Discussion on team integration following the merger of two teams.
+
+### Key Decisions:
+- Use Pattadon’s repository for the merged team; the other team will need to learn the new tech stack.
+- Adopt story mapping and GitHub Projects to track work.
+- Schedule weekly meetings on Mondays at 8:00 PM.
+
+### Challenges:
+- Some team members are new to JavaScript and need time to learn.
+- All project documentation requires a thorough review.
+
+---
+
+## Iteration 4 (07/10/2024)  
+**Attendees**: Sirin, Pattadon, Naytitorn  
+**Meeting Type**: Code Review Meeting  
+
+### Discussion:
+- Basic planning and code review were conducted.
+
+---
+
+## Iteration 5 (15/10/2024)  
+**Attendees**: Sirin, Pattadon, Nantawat, Naytitorn  
+**Meeting Type**: Retrospective  
+
+### What went well?
+- Communication has improved.
+
+### What went wrong?
+- Lack of progress tracking due to delayed updates.
+- Tasks were performed without consulting the project plan.
+- **User Mapping**: Not completed before starting tasks.
+- **Planning**: Lack of a clear plan before beginning work.
+
+### Areas for improvement:
+- Hold meetings on Fridays for better progress tracking.
