@@ -53,12 +53,7 @@ Separate into 3 roles
         </tbody>
 </table>
 
-
 ## Developement Plan
-
-## Development Plan
-
-## Development Plan Divided into 8 Iterations
 
 ### Iteration 1
 
