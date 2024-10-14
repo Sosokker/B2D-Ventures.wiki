@@ -51,7 +51,7 @@
 
 ---
 
-## Iteration 4 (07/10/2024)  
+## Iteration 4 (30/10/2024)  
 **Attendees**: Sirin, Pattadon, Naytitorn  
 **Meeting Type**: Code Review Meeting  
 
@@ -60,7 +60,7 @@
 
 ---
 
-## Iteration 5 (15/10/2024)  
+## Iteration 5 (7/10/2024)  
 **Attendees**: Sirin, Pattadon, Nantawat, Naytitorn  
 **Meeting Type**: Retrospective  
 
@@ -78,7 +78,7 @@
 
 ---
 
-## Iteration 6 (15/10/2024)  
+## Iteration 6 (14/10/2024)  
 **Attendees**: Sirin, Nantawat, Naytitorn  
 **Meeting Type**: Retrospective  
 
