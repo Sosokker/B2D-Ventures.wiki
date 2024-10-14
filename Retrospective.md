@@ -75,3 +75,20 @@
 
 ### Areas for improvement:
 - Hold meetings on Fridays for better progress tracking.
+
+---
+
+## Iteration 6 (15/10/2024)  
+**Attendees**: Sirin, Nantawat, Naytitorn  
+**Meeting Type**: Retrospective  
+
+### What went well:
+- Clear understanding of the problem
+- Smooth coding process
+
+### What went wrong:
+- Impact of [Brooks' Law](https://en.wikipedia.org/wiki/Brooks%27s_law) (adding manpower slowed progress)
+
+### Areas for improvement:
+- Enhance task segmentation
+- Improve task management
