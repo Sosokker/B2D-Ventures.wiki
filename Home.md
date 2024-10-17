@@ -3,7 +3,6 @@
 Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** developer's wiki. Please make sure to check the following essential resources before getting started:
 
 - **[Contributing Guidelines](https://github.com/Sosokker/B2D-Ventures/wiki/Contributor-Guideline)**
-- **[Coding Style Guidelines](https://github.com/Sosokker/B2D-Ventures/wiki/Coding-Guideline)**
 - **[Project Setup for Local Development](https://github.com/Sosokker/B2D-Ventures/wiki/How-to-setup-project-for-local-development)**
 
 ## Vision and Development Plan
