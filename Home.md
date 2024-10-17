@@ -12,8 +12,8 @@ Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** deve
 
 ### Key Documents:
 - **[Project Proposal](https://docs.google.com/document/d/1Eq4Pk0W7zJXRBw4bVAbbqvjSVTj67E4-zUuBfWSXT7Q/edit#heading=h.umrvu22j5ris)**
-- **[[Development Plan]]
-- **[[Vision Statement]]
+- **[[Development Plan]]**
+- **[[Vision Statement]]**
 - **[User Story Map](https://docs.google.com/spreadsheets/d/1Rl-W_A65sd-HSXg74AdkVCS_oKaHNeYqxKp-pnacAKs/edit?gid=1767904539#gid=1767904539)**
 
 ### Product Development:
