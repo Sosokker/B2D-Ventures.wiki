@@ -27,12 +27,12 @@ Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** deve
 
 ## Use Cases and Diagrams
 
-- **[[Use Cases Overview]]**
+- **[Use Cases Overview](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram)**
     - [Brief Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#brief-use-cases)  
     - [Casual Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#casual-use-cases)  
     - [Fully Dressed Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#fully-dressed-use-cases)
 
-- **[Sequence Diagram](#)**
+- **[[Sequence Diagram]]**
 
 ---
 
