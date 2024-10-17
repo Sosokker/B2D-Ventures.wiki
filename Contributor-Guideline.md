@@ -37,7 +37,7 @@ By default, we will have 3 branches
 Anyway, you can submit a addition pull requests:
 1. Fork the repository and create a new branch (`feature/your-feature-name`).
 2. Make your changes in the new branch.
-3. Ensure that your code follows the [Coding Standards](#coding-standards).
+3. Ensure that your code follows the [Coding Standards](https://github.com/dwarvesf/nextjs-boilerplate/blob/master/docs/CODE_STYLE.md).
 4. Write clear and concise [commit messages](#commit-message-guidelines).
 5. Test your changes thoroughly.
 6. Submit a pull request to the `main` branch with a detailed description of your changes.
