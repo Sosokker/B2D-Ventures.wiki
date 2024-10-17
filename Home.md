@@ -1,39 +1,47 @@
 # B2D Ventures Developer's Wiki
 
-This is [B2D Ventures](https://github.com/Sosokker/B2D-Ventures) developer's wiki.
+Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** developer's wiki. Please make sure to check the following essential resources before getting started:
 
-First of all, **please visit [Contributing Guideline](https://github.com/Sosokker/B2D-Ventures/wiki/Contributor-Guideline), [Coding Style Guideline](https://github.com/Sosokker/B2D-Ventures/wiki/Coding-Guideline), and [How to setup project for local development](https://github.com/Sosokker/B2D-Ventures/wiki/How-to-setup-project-for-local-development)**.
+- **[Contributing Guidelines](https://github.com/Sosokker/B2D-Ventures/wiki/Contributor-Guideline)**
+- **[Coding Style Guidelines](https://github.com/Sosokker/B2D-Ventures/wiki/Coding-Guideline)**
+- **[Project Setup for Local Development](https://github.com/Sosokker/B2D-Ventures/wiki/How-to-setup-project-for-local-development)**
 
+---
 
 ## Vision and Development Plan
-* [Project proposal](https://docs.google.com/document/d/1Eq4Pk0W7zJXRBw4bVAbbqvjSVTj67E4-zUuBfWSXT7Q/edit#heading=h.umrvu22j5ris)
 
-* [[Development Plan]]
+### Key Documents:
+- **[Project Proposal](https://docs.google.com/document/d/1Eq4Pk0W7zJXRBw4bVAbbqvjSVTj67E4-zUuBfWSXT7Q/edit#heading=h.umrvu22j5ris)**
+- **[Development Plan](#)**  
+- **[Vision Statement](#)**  
+- **[User Story Map](https://docs.google.com/spreadsheets/d/1Rl-W_A65sd-HSXg74AdkVCS_oKaHNeYqxKp-pnacAKs/edit?gid=1767904539#gid=1767904539)**
 
-* [[Vision Statement]]
+### Product Development:
+- **[Database and Design](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development)**  
+    - [Use Case Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#usecase-diagram)  
+    - [Sitemap](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#sitemap)  
+    - [Conceptual Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#conceptual-diagram)  
+    - [ER Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#er-diagram)
 
-* [User Story Map](https://docs.google.com/spreadsheets/d/1Rl-W_A65sd-HSXg74AdkVCS_oKaHNeYqxKp-pnacAKs/edit?gid=1767904539#gid=1767904539)
+---
 
-* [Product Development (Database/Design)](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development)
+## Use Cases and Diagrams
 
-    * [Usecase Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#usecase-diagram)
+- **[Use Cases Overview](#)**  
+    - [Brief Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#brief-use-cases)  
+    - [Casual Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#casual-use-cases)  
+    - [Fully Dressed Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#fully-dressed-use-cases)
 
-    * [Sitemap](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#sitemap)
+- **[Sequence Diagram](#)**
 
-    * [Conceptual Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#conceptual-diagram)
+---
 
-    * [ER Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#er-diagram)
+## Retrospective
 
-* [[Use Cases and Diagram]]
+- **[Retrospective](#)**
 
-    * [Brief Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#brief-use-cases)
+---
 
-    * [Casual Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#casual-use-cases)
+## Additional Resources
 
-    * [Fully Dressed Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#fully-dressed-use-cases)
-
-* [[Retrospective]]
-
-* [[Sequence Diagram]]
-
-* [UAT Doc](https://docs.google.com/document/d/1iZ0PNvSJi8_6T2wQ8FS_Gy4x4iu91H0PxbfgWGaLaZ0/edit?usp=sharing)
+- **[UAT Documentation](https://docs.google.com/document/d/1iZ0PNvSJi8_6T2wQ8FS_Gy4x4iu91H0PxbfgWGaLaZ0/edit?usp=sharing)**  
