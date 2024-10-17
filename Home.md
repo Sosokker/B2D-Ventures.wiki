@@ -10,7 +10,7 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
 
 * [[Development Plan]]
 
-* [Vision Statement](https://github.com/Sosokker/B2D-Ventures/wiki/Vision-Statement)
+* [[Vision Statement]]
 
 * [User Story Map](https://docs.google.com/spreadsheets/d/1Rl-W_A65sd-HSXg74AdkVCS_oKaHNeYqxKp-pnacAKs/edit?gid=1767904539#gid=1767904539)
 
@@ -24,7 +24,7 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
 
     * [ER Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#er-diagram)
 
-* [Use Cases and Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram)
+* [[Use Cases and Diagram]]
 
     * [Brief Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#brief-use-cases)
 
@@ -32,7 +32,7 @@ First of all, **please visit [Contributing Guideline](https://github.com/Sosokke
 
     * [Fully Dressed Use Cases](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram#fully-dressed-use-cases)
 
-* [Retrospective](https://github.com/Sosokker/B2D-Ventures/wiki/Retrospective)
+* [[Retrospective]]
 
 * [[Sequence Diagram]]
 
