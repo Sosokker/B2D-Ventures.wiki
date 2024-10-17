@@ -6,8 +6,6 @@ Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** deve
 - **[Coding Style Guidelines](https://github.com/Sosokker/B2D-Ventures/wiki/Coding-Guideline)**
 - **[Project Setup for Local Development](https://github.com/Sosokker/B2D-Ventures/wiki/How-to-setup-project-for-local-development)**
 
----
-
 ## Vision and Development Plan
 
 ### Key Documents:
@@ -23,8 +21,6 @@ Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** deve
     - [Conceptual Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#conceptual-diagram)  
     - [ER Diagram](https://github.com/Sosokker/B2D-Ventures/wiki/Product-Development#er-diagram)
 
----
-
 ## Use Cases and Diagrams
 
 - **[Use Cases Overview](https://github.com/Sosokker/B2D-Ventures/wiki/Use-Cases-and-Diagram)**
@@ -34,13 +30,9 @@ Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** deve
 
 - **[[Sequence Diagram]]**
 
----
-
 ## Retrospective
 
 - **[[Retrospective]]**
-
----
 
 ## Additional Resources
 
