@@ -36,3 +36,4 @@ Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** deve
 ## Additional Resources
 
 - **[UAT Documentation](https://docs.google.com/document/d/1iZ0PNvSJi8_6T2wQ8FS_Gy4x4iu91H0PxbfgWGaLaZ0/edit?usp=sharing)**  
+- **[Project Delivery Report](https://docs.google.com/document/d/1kkDGAD9TJYS5-ABWfai203qdekSV4x4khai6Xt2Bgyw/edit?usp=sharing)**
