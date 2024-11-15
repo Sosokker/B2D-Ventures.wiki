@@ -18,15 +18,15 @@
    ```
 
 3. **Set Up the Environment File**  
-   Create a `.env` file by copying the existing `sample.env` file:
+   Create a `.env` file by copying the existing `.env.example` file:
 
    - For **Mac/Linux**, use the command to copy the file.
    ```bash
-   cp sample.env .env
+   cp .env.example .env
    ```
    - For **Windows**, use the command to copy the file.
    ```bash
-   copy sample.env .env
+   copy .env.example .env
    ```
 
 4. **Install Project Dependencies**  
