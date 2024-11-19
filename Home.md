@@ -33,7 +33,11 @@ Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** deve
 
 - **[[Retrospective]]**
 
+## UAT Documentation
+
+- **[#1](https://docs.google.com/document/d/1iZ0PNvSJi8_6T2wQ8FS_Gy4x4iu91H0PxbfgWGaLaZ0/edit?usp=sharing)** 
+- **[#2](https://docs.google.com/document/d/1pCj56qe2zM7H4Qcw3ooYN73PUPOfksih1tpC-2u9pzo/edit?usp=sharing)** 
+ 
 ## Additional Resources
 
-- **[UAT Documentation](https://docs.google.com/document/d/1iZ0PNvSJi8_6T2wQ8FS_Gy4x4iu91H0PxbfgWGaLaZ0/edit?usp=sharing)**  
 - **[Project Delivery Report](https://docs.google.com/document/d/1kkDGAD9TJYS5-ABWfai203qdekSV4x4khai6Xt2Bgyw/edit?usp=sharing)**
