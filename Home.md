@@ -41,3 +41,4 @@ Welcome to the **[B2D Ventures](https://github.com/Sosokker/B2D-Ventures)** deve
 ## Additional Resources
 
 - **[Project Delivery Report](https://docs.google.com/document/d/1kkDGAD9TJYS5-ABWfai203qdekSV4x4khai6Xt2Bgyw/edit?usp=sharing)**
+- **[Project Security Report](https://docs.google.com/document/d/1mAGzPeRYo6ZadlWJps49-5_zZze1S80kdAU1UFIvD6k/edit?usp=sharing)**
